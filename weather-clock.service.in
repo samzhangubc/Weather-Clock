@@ -1,0 +1,27 @@
+[Unit]
+Description=Vancouver weather clock on the built-in screen
+After=systemd-user-sessions.service plymouth-quit-wait.service
+Conflicts=getty@tty1.service
+
+[Service]
+Type=simple
+User=@USER@
+SupplementaryGroups=video
+ExecStart=/usr/bin/python3 -I /opt/vancouver-weather-clock/clock.py
+Restart=always
+RestartSec=5
+RuntimeDirectory=weather-clock
+Environment=XDG_RUNTIME_DIR=/run/weather-clock
+StandardInput=null
+StandardOutput=journal
+StandardError=journal
+TTYPath=/dev/tty1
+TTYReset=yes
+TTYVHangup=yes
+TTYVTDisallocate=yes
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+
+[Install]
+WantedBy=multi-user.target

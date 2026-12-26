@@ -1,0 +1,12 @@
+wallscreen, Side B by frodo4fingers (MIT, see LICENSE)
+https://github.com/frodo4fingers/wallscreen/tree/116e7c5e789f35906502826c1a1e05bf889d95d8/package/contents/ui/styles/sideb/room.jpg
+AI-generated room painting from the original Side B scene.
+Cropped for 3:2, with lighting, rain and snow rendered by the clock.
+
+DM Sans by the DM Sans Project Authors (OFL, see OFL.txt)
+https://github.com/google/fonts/tree/main/ofl/dmsans
+
+Weather and sunrise/sunset data by Open-Meteo, https://open-meteo.com/
+
+Clear, cloudy, sunrise and dry night backgrounds are generative edits of the Side B crop made with OpenAI ImageGen.
+The bright cloudy background is a generative edit of the Side B source painting made with OpenAI ImageGen.
